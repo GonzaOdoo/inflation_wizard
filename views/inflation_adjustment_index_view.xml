@@ -4,11 +4,11 @@
         <field name="name">inflation.adjustment.index.list</field>
         <field name="model">inflation.adjustment.index</field>
         <field name="arch" type="xml">
-            <tree editable="top">
+            <list editable="top">
                 <field name="date"/>
                 <field name="value"/>
                 <field name="xml_id" groups="base.group_no_one"/>
-            </tree>
+            </list>
         </field>
     </record>
 
