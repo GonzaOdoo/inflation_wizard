@@ -28,7 +28,7 @@ class InflationAdjustment(models.TransientModel):
         string="Empresa",
         required=True,
     )
-    account_id = fields.Many2one("account.account",string="Cuenta", domain=[("deprecated", "=", False)], required=True, check_company=True)
+    account_id = fields.Many2one("account.account",string="Cuenta", domain=[("active", "=", True)], required=True, check_company=True)
     start_index = fields.Float(
         compute="_compute_index",
     )
